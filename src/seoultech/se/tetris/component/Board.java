@@ -47,6 +47,7 @@ public class Board extends JFrame {
 	
 	public Board() {
 		super("SeoulTech SE Tetris");
+		GameIcon.install(this);
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		
 		//Board display setting.
